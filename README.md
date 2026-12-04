@@ -1,5 +1,7 @@
 # HexHaven
 
+**简体中文** · [English](README.en.md)
+
 HexHaven 是一款结合家园建造、大世界探索和六边格回合制战斗的游戏。四名干员来到陌生的世界，你要为他们找一处落脚点，从搭建第一个据点开始，组织生产、探索遗迹，并与盘踞在野外的敌人交战。
 
 **[下载最新 Windows x64 试玩版](https://github.com/NjuCodeNoob/HexHaven/releases/latest)**
